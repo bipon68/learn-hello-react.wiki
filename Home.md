@@ -56,4 +56,15 @@ Welcome to the learn-hello-react wiki!
 - GetConnected Complex Component
 - Challenge - pass people array to the FriendLy component
 
+## state-project
+
+### State, Props & Class
+
+- Create class component for DinnerVote
+- Create a state
+- State change in add event
+- Data pass by props
+- bind(this) in react
+
+
 
