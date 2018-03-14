@@ -3,7 +3,7 @@ Welcome to the learn-hello-react wiki!
 ## 01-part (jsx, react render)
 
 ### JSX, React Render
-- JSX, JSX Variables
+- JSX, JSX Variables (https://reactjs.org/docs/introducing-jsx.html)
 - Render react to the dom - will accept two argument (react what, react where)
 
 ## 02-part (stateless function component, class component)
