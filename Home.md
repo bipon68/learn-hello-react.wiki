@@ -55,6 +55,13 @@ Welcome to the learn-hello-react wiki!
 - way of class pattern component
 - way of function pattern component
 
+## 07-part (event method, Components, function)
+- Create Note Component
+- Create Warning Class Component
+- Challenge - Name two functions to run whenever event occurs
+- Challenge - Create two functions above the render method
+
+
 
 ## capstone-project-one
 
