@@ -30,6 +30,11 @@ Welcome to the learn-hello-react wiki!
 - Class component
 - Render within one parent Component
 
+## 05-part (style component, class component, this)
+- Style Components
+- Class component
+- Noted: when create a class base component then props inject with this
+
 
 ## capstone-project-one
 
