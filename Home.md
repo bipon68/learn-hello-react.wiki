@@ -17,6 +17,16 @@ Welcome to the learn-hello-react wiki!
 - To the dom within one parent DIV
 - Create first class component
 
+## 03-part (style component, class component)
+
+### Style Components, Class Component
+
+- Style Components
+- Create class component
+- Class base style
+
+
+
 ## capstone-project-one
 
 ### index.html
