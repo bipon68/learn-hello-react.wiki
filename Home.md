@@ -25,6 +25,10 @@ Welcome to the learn-hello-react wiki!
 - Create class component
 - Class base style
 
+## 04-part (style component, class component, Render within one parent Component)
+- Style Components
+- Class component
+- Render within one parent Component
 
 
 ## capstone-project-one
