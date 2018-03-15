@@ -61,6 +61,13 @@ Welcome to the learn-hello-react wiki!
 - Challenge - Name two functions to run whenever event occurs
 - Challenge - Create two functions above the render method
 
+## 08-part (Constructor, event, state, props, arrow function)
+- Bind in constructor
+- Use arrow function in Render
+- preventDefault()
+- state, props, bind
+
+
 
 
 ## capstone-project-one
